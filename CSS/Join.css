@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #F3F2F0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    margin: 24px 0 0 85px;
+    align-self: flex-start;
+}
+
+.logo img {
+    width: 135px;
+}
+
+.title {
+    font-weight: normal;
+    padding: 24px;
+    text-align: center;
+}
+
+.join-form {
+    max-width: 400px;
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.join-form .input-fields {
+    display: flex;
+    flex-direction: column;
+}
+
+.join-form .input-fields>span {
+    margin: 16px 0 5px 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #000000bf;
+}
+
+.join-form .input-fields input {
+    width: 100%;
+    padding: 8px 16px;
+    border: 1px solid #404040;
+    border-radius: 4px;
+    outline: none;
+    cursor: default;
+}
+
+.join-form .input-fields input:hover {
+    background-color: #F5F5F5;
+    outline: 1.2px solid black;
+}
+
+.join-form .input-fields .password-input {
+    position: relative;
+}
+
+.join-form .input-fields .password-input input {
+    padding-right: 55px;
+}
+
+.join-form .input-fields .password-input .show {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 8px;
+    color: #0a66c2;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.join-form .remember {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.join-form .remember input {
+    width: 20px;
+    height: 20px;
+    accent-color: #057642;
+}
+
+.join-form .remember span {
+    font-size: 14px;
+}
+
+.join-form .terms-text {
+    font-size: 11px;
+    line-height: 1.15rem;
+    text-align: center;
+    color: #00000099;
+}
+
+.join-form .terms-text span {
+    color: #0a66c2;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.join-form .terms-text span:hover {
+    text-decoration: underline;
+}
+
+.join-form .join-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px 0;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 25px;
+    background-color: #0a66c2;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.1s ease;
+}
+
+.join-form .join-btn:hover {
+    background-color: #004182;
+}
+
+.join-form .or {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 22px;
+}
+
+.join-form .or div {
+    width: 43%;
+    border: 0.5px solid rgba(211, 211, 211, 0.719);
+}
+
+.join-form .or span {
+    font-size: 15px;
+    color: #000000a0;
+}
+
+.join-form .btn-group {
+    margin-top: 14px;
+}
+
+.join-form .btn-group a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    gap: 10px;
+    width: 92%;
+    margin: 0 auto;
+    margin-top: 14px;
+    padding: 11px 0;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 24px;
+    border: 1.4px solid #9d9d9d;
+    color: #323130;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.join-form .btn-group a:hover {
+    background-color: #EFEFEF;
+}
+
+.join-form .btn-group a:active {
+    background-color: #F0F5FE;
+    transition: none;
+}
+
+.join-form .btn-group a img {
+    width: 18px;
+}
+
+.signin-link {
+    display: block;
+    text-align: center;
+    margin-top: 35px;
+    font-size: 15px;
+}
+
+.help-text {
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.signin-link a,
+.help-text a {
+    text-decoration: none;
+    color: #0a66c2;
+    font-weight: 500;
+}
+
+.signin-link a:hover,
+.help-text a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 24px 20px;
+    font-size: 12px;
+}
+
+footer ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+footer ul img {
+    width: 55px;
+}
+
+footer ul span {
+    font-weight: 100;
+    font-size: 11px;
+}
+
+footer ul li {
+    list-style: none;
+    color: #00000099;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+footer ul li:hover {
+    text-decoration: underline;
+    color: #294182;
+}
+
+footer ul .lang:hover {
+    color: #0a66c2;
+    text-decoration: none;
+}
+
+.or-mobile {
+    display: none;
+    margin-top: 25px;
+    padding: 0 25px;
+    width: 100%;
+}
+
+.or-mobile div {
+    border-top: 0.5px solid rgba(211, 211, 211, 0.719);
+}
+
+@media (max-width: 768px) {
+    body {
+        background-color: #fff;
+    }
+
+    .logo {
+        margin: 25px 0 0 25px;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+
+    .title {
+        padding: 32px 24px 0 24px;
+        font-size: 28px;
+    }
+
+    .join-form {
+        max-width: 400px;
+        box-shadow: none;
+        padding: 0 24px;
+    }
+
+    .or-mobile {
+        display: block;
+    }
+
+    .help-text {
+        margin-bottom: 25px;
+        font-size: 12px;
+    }
+
+    footer {
+        display: none;
+    }
+}
